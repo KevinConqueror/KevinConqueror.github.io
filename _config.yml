@@ -23,14 +23,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yikang Zhou"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Artificial Intelligence, School of Computer, Wuhan University"
+  bio              : "Artificial Intelligence, Wuhan University"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=L9hYZ5gAAAAJ"
   email            : "ykzhou@whu.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              : "https://kevinconqueror.github.io/"
+  uri              :
   bitbucket        :
   codepen          :
   dribbble         :
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  x                : "kang42593"
+  twitter          : "kang42593"
   vine             :
   weibo            :
   xing             :
